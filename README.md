@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/logo.svg" alt="Kukina Tech" width="260">
+  <img src="brand/logo-mark.svg" alt="Kukina Tech" width="120">
 </p>
 
 # Kukina Tech
@@ -19,15 +19,14 @@ Minimalista e profissional: poucas cores, uma fonte e artes próprias em SVG.
 | Texto | `#3B4660` |
 | Fundo alternativo | `#F6F8FC` |
 | Bordas | `#E3E8F2` |
-| Fonte | [Inter](https://fonts.google.com/specimen/Inter) (400–700) |
+| Fonte (também no nome "Kukina Tech", escrito como texto) | [Inter](https://fonts.google.com/specimen/Inter) (400–700) |
 
 ### Arquivos da marca
 
 | Arquivo | Uso |
 |---|---|
-| [`brand/logo.svg`](brand/logo.svg) | Logo completo (símbolo + nome) |
-| [`brand/logo-mark.svg`](brand/logo-mark.svg) | Só o símbolo "K", para avatares e espaços pequenos |
-| [`favicon.svg`](favicon.svg) | Ícone da aba do navegador |
+| [`brand/logo-mark.svg`](brand/logo-mark.svg) | Símbolo "K" em estilo desenho técnico, com as linhas de construção |
+| [`favicon.svg`](favicon.svg) | "K" sem linhas, para tamanhos pequenos (aba, rodapé) |
 | [`brand/hero.svg`](brand/hero.svg) | Ilustração do topo do site |
 
 ## Estrutura

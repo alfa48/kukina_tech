@@ -65,5 +65,7 @@ h3{font-size:18px;margin-bottom:8px}
   .grid,.steps{grid-template-columns:1fr}
   .section{padding:64px 0}
   .cta{padding:36px 28px}
-  .brand img{width:130px}
+  .brand{font-size:18px}
 }
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--ink);letter-spacing:-.02em}
+.brand em{font-style:normal;font-weight:600;color:var(--muted)}
