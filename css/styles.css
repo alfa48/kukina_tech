@@ -22,7 +22,7 @@ h3{font-size:18px;margin-bottom:8px}
 .btn-light{background:#fff;color:var(--ink)}
 .btn-light:hover{background:#EEF3FF}
 
-.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
 .menu{display:flex;align-items:center;gap:32px;font-size:15px;font-weight:500}
 .menu a:not(.btn){color:var(--text)}
@@ -70,3 +70,4 @@ h3{font-size:18px;margin-bottom:8px}
 }
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--ink);letter-spacing:-.02em}
 .brand em{font-style:normal;font-weight:600;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
