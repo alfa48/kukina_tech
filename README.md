@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/logo-mark.svg" alt="Kukina Tech" width="120">
+  <img src="brand/logo-k.svg" alt="Kukina Tech" width="120">
 </p>
 
 # Kukina Tech
@@ -25,8 +25,8 @@ Minimalista e profissional: poucas cores, uma fonte e artes próprias em SVG.
 
 | Arquivo | Uso |
 |---|---|
-| [`brand/logo-mark.svg`](brand/logo-mark.svg) | Símbolo "K" em estilo desenho técnico, com as linhas de construção |
-| [`favicon.svg`](favicon.svg) | "K" sem linhas, para tamanhos pequenos (aba, rodapé) |
+| [`brand/logo-k.svg`](brand/logo-k.svg) | Símbolo "K" em estilo desenho técnico, com as linhas de construção |
+| [`brand/logo-k-small.svg`](brand/logo-k-small.svg) | "K" sem linhas, para tamanhos pequenos (aba, rodapé) |
 | [`brand/hero.svg`](brand/hero.svg) | Ilustração do topo do site |
 
 ## Estrutura
@@ -34,8 +34,7 @@ Minimalista e profissional: poucas cores, uma fonte e artes próprias em SVG.
 ```
 index.html        página única
 css/styles.css    estilos (cores em variáveis no :root)
-brand/            logo e ilustrações
-favicon.svg
+brand/            logo, favicon e ilustrações
 ```
 
 ## Rodar localmente

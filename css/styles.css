@@ -58,6 +58,7 @@ h3{font-size:18px;margin-bottom:8px}
 @media (max-width:960px){
   .hero-inner{grid-template-columns:1fr}
   .hero{padding:56px 0}
+  .hero-art{max-width:340px;margin:0 auto}
   .grid,.steps{grid-template-columns:repeat(2,1fr)}
   .menu a:not(.btn){display:none}
 }
