@@ -28,6 +28,7 @@ Minimalista e profissional: poucas cores, uma fonte e artes próprias em SVG.
 | [`brand/logo-k.svg`](brand/logo-k.svg) | Símbolo "K" em estilo desenho técnico, com as linhas de construção |
 | [`brand/logo-k-small.svg`](brand/logo-k-small.svg) | "K" sem linhas, para tamanhos pequenos (aba, rodapé) |
 | [`brand/hero.svg`](brand/hero.svg) | Ilustração do topo do site |
+| [`brand/logo/`](brand/logo/) | Kit do logo em SVG e PNG (fundo transparente): horizontal, vertical, símbolo, símbolo simples e ícone de app, com versões negativas para fundo escuro. Visão geral em [`kukina-apresentacao.png`](brand/logo/kukina-apresentacao.png) |
 
 ## Estrutura
 
