@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-    <link rel="stylesheet" href="css/styles.css?v=4">
+    <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 
@@ -71,14 +71,6 @@
         </div>
     </header>
 
-    <section class="strip">
-        <div class="container strip-inner">
-            <span>Âmbito e preço por escrito</span>
-            <span>Código e domínio em nome do cliente</span>
-            <span>Entregas semanais visíveis</span>
-            <span>Suporte depois do lançamento</span>
-        </div>
-    </section>
 
     <section id="servicos" class="section">
         <div class="container">
@@ -162,12 +154,15 @@
                 <span class="num">03 / Processo</span>
                 <h2>Do primeiro contacto ao lançamento</h2>
             </div>
-            <ol class="steps">
-                <li class="reveal"><b>01</b><h3>Diagnóstico</h3><p>Uma conversa para perceber o negócio, o problema e o que é sucesso para si.</p></li>
-                <li class="reveal"><b>02</b><h3>Proposta</h3><p>Documento com âmbito, calendário e investimento. Só avançamos com o seu acordo.</p></li>
-                <li class="reveal"><b>03</b><h3>Desenho e construção</h3><p>Protótipo para validar, depois desenvolvimento em ciclos semanais.</p></li>
-                <li class="reveal"><b>04</b><h3>Lançamento e suporte</h3><p>Publicação, formação da equipa e acompanhamento contínuo.</p></li>
-            </ol>
+            <div class="timeline" id="timeline">
+                <div class="tl-track" aria-hidden="true"><div class="tl-fill"></div></div>
+                <ol class="tl-steps">
+                    <li><span class="tl-node" aria-hidden="true"></span><b>01</b><h3>Diagnóstico</h3><p>Uma conversa para perceber o negócio, o problema e o que é sucesso para si.</p></li>
+                    <li><span class="tl-node" aria-hidden="true"></span><b>02</b><h3>Proposta</h3><p>Documento com âmbito, calendário e investimento. Só avançamos com o seu acordo.</p></li>
+                    <li><span class="tl-node" aria-hidden="true"></span><b>03</b><h3>Desenho e construção</h3><p>Protótipo para validar, depois desenvolvimento em ciclos semanais.</p></li>
+                    <li><span class="tl-node" aria-hidden="true"></span><b>04</b><h3>Lançamento e suporte</h3><p>Publicação, formação da equipa e acompanhamento contínuo.</p></li>
+                </ol>
+            </div>
         </div>
     </section>
 
@@ -259,6 +254,52 @@
         } else {
             document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
         }
+
+        // Linha do tempo: a linha desenha-se com a rolagem e cada etapa acende quando é alcançada
+        (() => {
+            const tl = document.getElementById('timeline');
+            if (!tl) return;
+            const fill = tl.querySelector('.tl-fill');
+            const track = tl.querySelector('.tl-track');
+            const items = [...tl.querySelectorAll('.tl-steps li')];
+            const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+            let shown = 0, target = 0, stops = [], vertical = false, raf = 0;
+
+            const measure = () => {
+                vertical = getComputedStyle(tl).getPropertyValue('--vertical').trim() === '1';
+                const t = track.getBoundingClientRect();
+                const len = vertical ? t.height : t.width;
+                stops = items.map(li => {
+                    const n = li.querySelector('.tl-node').getBoundingClientRect();
+                    const pos = vertical ? (n.top + n.height / 2 - t.top) : (n.left + n.width / 2 - t.left);
+                    return Math.max(0, Math.min(1, pos / len));
+                });
+            };
+            const goal = () => {
+                const r = tl.getBoundingClientRect(), vh = innerHeight;
+                const start = vh * 0.92, end = vertical ? vh * 0.6 - r.height : vh * 0.2;
+                const p = (start - r.top) / (start - end);
+                return Math.max(0, Math.min(1, p));
+            };
+            const paint = () => {
+                tl.style.setProperty('--p', shown.toFixed(4));
+                items.forEach((li, i) => li.classList.toggle('on', shown >= stops[i] - 0.001));
+            };
+            const tick = () => {
+                shown += (target - shown) * 0.09;
+                if (Math.abs(target - shown) < 0.0005) shown = target;
+                paint();
+                raf = shown === target ? 0 : requestAnimationFrame(tick);
+            };
+            const update = () => {
+                target = goal();
+                if (still) { shown = target; paint(); return; }
+                if (!raf) raf = requestAnimationFrame(tick);
+            };
+            measure(); update();
+            addEventListener('scroll', update, { passive: true });
+            addEventListener('resize', () => { measure(); update(); });
+        })();
     </script>
 </body>
 </html>
