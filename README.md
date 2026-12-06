@@ -4,7 +4,7 @@
 
 # Kukina Tech
 
-Site institucional da Kukina Tech, empresa especializada em websites responsivos, aplicativos mobile e desktop, sistemas de gestão e APIs RESTful.
+Site institucional da Kukina Tech, empresa especializada em websites responsivos, aplicações móveis e para computador, sistemas de gestão e APIs RESTful.
 
 **Site:** https://alfa48.github.io/kukina_tech/
 
@@ -23,13 +23,13 @@ Estúdio de engenharia: azul-marinho profundo, grelha de desenho técnico e o "K
 | Fonte de destaque (palavras em itálico nos títulos) | [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif) |
 | Fundo escuro (topo, compromissos, contacto) | `#08142B` |
 
-### Arquivos da marca
+### Ficheiros da marca
 
-| Arquivo | Uso |
+| Ficheiro | Uso |
 |---|---|
 | [`brand/logo-k.svg`](brand/logo-k.svg) | Símbolo "K" em estilo desenho técnico, com as linhas de construção |
 | [`brand/logo-k-small.svg`](brand/logo-k-small.svg) | "K" sem linhas, para tamanhos pequenos (aba, rodapé) |
-| [`brand/logo/`](brand/logo/) | Kit do logo em SVG e PNG (fundo transparente): horizontal, vertical, símbolo, símbolo simples e ícone de app, com versões negativas para fundo escuro. Visão geral em [`kukina-apresentacao.png`](brand/logo/kukina-apresentacao.png) |
+| [`brand/logo/`](brand/logo/) | Kit do logo em SVG e PNG (fundo transparente): horizontal, vertical, símbolo, símbolo simples e ícone de aplicação, com versões negativas para fundo escuro. Visão geral em [`kukina-apresentacao.png`](brand/logo/kukina-apresentacao.png) |
 
 ## Estrutura
 
@@ -39,9 +39,9 @@ css/styles.css    estilos (cores em variáveis no :root)
 brand/            logo, favicon e ilustrações
 ```
 
-## Rodar localmente
+## Executar localmente
 
-Site estático, sem build:
+Site estático, sem compilação:
 
 ```bash
 python3 -m http.server 8000
@@ -50,4 +50,4 @@ python3 -m http.server 8000
 
 ## Publicação
 
-Publicado pelo GitHub Pages a partir da branch `main`. Cada push atualiza o site.
+Publicado pelo GitHub Pages a partir do ramo `main`. Cada push atualiza o site.
