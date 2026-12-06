@@ -10,7 +10,7 @@ Site institucional da Kukina Tech, empresa especializada em websites responsivos
 
 ## Identidade visual
 
-Minimalista e profissional: poucas cores, uma fonte e artes próprias em SVG.
+Estúdio de engenharia: azul-marinho profundo, grelha de desenho técnico e o "K" com as suas linhas de construção, que se desenha sozinho no topo do site.
 
 | Elemento | Valor |
 |---|---|
@@ -19,7 +19,9 @@ Minimalista e profissional: poucas cores, uma fonte e artes próprias em SVG.
 | Texto | `#3B4660` |
 | Fundo alternativo | `#F6F8FC` |
 | Bordas | `#E3E8F2` |
-| Fonte (também no nome "Kukina Tech", escrito como texto) | [Inter](https://fonts.google.com/specimen/Inter) (400–700) |
+| Fonte principal (também no nome "Kukina Tech") | [Inter](https://fonts.google.com/specimen/Inter) (400–700) |
+| Fonte de destaque (palavras em itálico nos títulos) | [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif) |
+| Fundo escuro (topo, compromissos, contacto) | `#08142B` |
 
 ### Arquivos da marca
 
@@ -27,7 +29,6 @@ Minimalista e profissional: poucas cores, uma fonte e artes próprias em SVG.
 |---|---|
 | [`brand/logo-k.svg`](brand/logo-k.svg) | Símbolo "K" em estilo desenho técnico, com as linhas de construção |
 | [`brand/logo-k-small.svg`](brand/logo-k-small.svg) | "K" sem linhas, para tamanhos pequenos (aba, rodapé) |
-| [`brand/hero.svg`](brand/hero.svg) | Ilustração do topo do site |
 | [`brand/logo/`](brand/logo/) | Kit do logo em SVG e PNG (fundo transparente): horizontal, vertical, símbolo, símbolo simples e ícone de app, com versões negativas para fundo escuro. Visão geral em [`kukina-apresentacao.png`](brand/logo/kukina-apresentacao.png) |
 
 ## Estrutura
